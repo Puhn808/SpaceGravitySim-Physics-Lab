@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body { background: #171b33; color: #e8e6f5; font-family: "Segoe UI", system-ui, sans-serif; }
+button, select, input[type="number"] { background: #262c4f; border: 1px solid #454d7d; border-radius: 4px; padding: 4px 10px; }
+button { cursor: pointer; }
+button[aria-pressed="true"] { background: #454d7d; }
+button:disabled { opacity: .4; }
